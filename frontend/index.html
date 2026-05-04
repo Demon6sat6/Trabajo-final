@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Botica Nova Salud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Botica Nova Salud - Sistema de Inventario</h1>
+
+    <div id="notificacion" class="notificacion"></div>
+
+    <div class="container">
+
+        <h2>Registrar Producto</h2>
+        <input type="text" id="nombre" placeholder="Nombre del producto">
+        <input type="number" id="precio" placeholder="Precio">
+        <input type="number" id="stock" placeholder="Stock">
+        <input type="number" id="minimo" placeholder="Stock mínimo">
+        <button id="btnAgregar" type="button">Agregar</button>
+
+        <h2>Registrar Venta</h2>
+        <input type="text" id="productoVenta" placeholder="Nombre del producto">
+        <input type="number" id="cantidadVenta" placeholder="Cantidad">
+        <button id="btnVender" type="button">Vender</button>
+
+        <h2>Inventario</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Alerta</th>
+                </tr>
+            </thead>
+            <tbody id="tablaProductos"></tbody>
+        </table>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
